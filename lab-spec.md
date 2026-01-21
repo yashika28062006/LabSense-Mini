@@ -20,3 +20,17 @@ Beginner learners.
 - Learner understands mistakes
 - AI feedback is actionable
 - Learner improves prompt
+# QA Test Matrix
+
+| ID | Scenario | Expected Result |
+|----|--------|-----------------|
+| TC-01 | Load lab | Lab loads successfully |
+| TC-02 | Instruction clarity | Learner understands task |
+| TC-03 | Empty input | Validation error shown |
+| TC-04 | Prompt submit | AI feedback returned |
+| TC-05 | Partial correct | Specific guidance provided |
+| TC-06 | Weak prompt | No generic feedback |
+| TC-07 | Resubmission | Improvement acknowledged |
+| TC-08 | Refresh | State preserved |
+| TC-09 | AI failure | Clear fallback message |
+| TC-10 | Completion | Lab completion visible |
